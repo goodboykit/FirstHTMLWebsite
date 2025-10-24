@@ -1,0 +1,162 @@
+/* styles.css */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1e1e1e;
+    color: #fff;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+table {
+    width: 70%;
+    border-collapse: collapse;
+    margin: 50px auto;
+    background-color: #282828;
+    color: #fff;
+}
+
+caption {
+    font-size: 2em;
+    margin: 20px 0;
+    color: #ff4500; /* A color that represents the fiery spirit of Demon Slayer */
+}
+
+thead th, tfoot td {
+    background-color: #ff4500; /* Matching the fiery spirit of the series */
+    padding: 15px;
+    border: 2px solid #fff;
+}
+
+tbody td {
+    padding: 15px;
+    border: 2px solid #fff;
+}
+
+th, td {
+    text-align: center;
+    font-size: 1.2em;
+}
+
+tfoot td {
+    font-weight: bold;
+}
+
+tbody img {
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+}
+
+form {
+    background-color: #282828;
+    width: 550px;
+    height: 300px;
+    padding: 20px;
+    margin: 50px auto;
+    border: 1px solid #ff4500;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 69, 0, 0.5);
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+}
+
+legend {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+label {
+    float: left;
+    clear: left;
+    display: block;
+    width: 100px;
+    text-align: right;
+    padding-right: 10px;
+    margin-top: 10px;
+    color: #fff;
+}
+
+input, textarea {
+    margin-top: 10px;
+    display: block;
+    width: calc(100% - 140px); /* Adjust width to fit within the form */
+    padding: 10px;
+    border: 1px solid #ff4500;
+    border-radius: 5px;
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+input[type="submit"] {
+    margin-left: 0; /* Center align the submit button */
+    margin-top: 20px;
+    padding: 20px 20px;
+    background-color: #ff4500;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    width: 200px;
+    margin: 20px auto 0 auto;
+}
+
+input[type="submit"]:hover {
+    background-color: #e03e00;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Arial';
+}
+body h1{
+    font-size: 50px;
+
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    justify-content:center;
+    width: 60%;
+    border: 1px solid #000000;
+    padding: 40px;
+}
+
+.item {
+    background-color:  #344061;
+    border: 1px solid rgb(125, 27, 27);
+    padding: 50px;
+    margin: 10%;
+    text-align: center;
+}
+
+.item img {
+    max-width: 100%;
+    height: auto;
+} */
